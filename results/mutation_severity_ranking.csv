@@ -1,0 +1,6 @@
+Mutation,ΔpI,ΔGRAVY,ΔInstability,Severity_Score,Predicted_Impact
+R248Q,0.13,0.01,1.65,1.79,Moderate
+R282W,0.13,0.01,1.26,1.4,Moderate
+R175H,0.08,0.01,0.97,1.06,Moderate
+G245S,0.0,0.0,0.31,0.31,Low
+R273H,0.08,0.01,0.0,0.09,Low
